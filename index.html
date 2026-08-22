@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Weather App</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div>
+
+                <h1>Weatherly</h1>
+
+                <p>
+                    Check the weather anywhere
+                </p>
+
+            </div>
+
+            <button
+                id="locationBtn"
+                class="location-btn"
+            >
+                📍 My Location
+            </button>
+
+        </header>
+
+
+        <!-- Search -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <input
+                    id="cityInput"
+                    type="text"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Weather Card -->
+
+        <section class="weather-card">
+
+            <div class="weather-location">
+
+                <p id="country">
+                    India
+                </p>
+
+                <h2 id="city">
+                    New Delhi
+                </h2>
+
+            </div>
+
+
+            <div class="temperature-section">
+
+                <div
+                    id="weatherIcon"
+                    class="weather-icon"
+                >
+                    ☀️
+                </div>
+
+                <div>
+
+                    <h2 id="temperature">
+                        --°
+                    </h2>
+
+                    <p id="condition">
+                        Search a city
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <p class="feels-like">
+
+                Feels like
+
+                <strong id="feelsLike">
+                    --°C
+                </strong>
+
+            </p>
+
+        </section>
+
+
+        <!-- Weather Details -->
+
+        <section class="weather-details">
+
+            <div class="detail-card">
+
+                <span class="detail-icon">
+                    💧
+                </span>
+
+                <p>
+                    Humidity
+                </p>
+
+                <h3 id="humidity">
+                    --%
+                </h3>
+
+            </div>
+
+
+            <div class="detail-card">
+
+                <span class="detail-icon">
+                    💨
+                </span>
+
+                <p>
+                    Wind
+                </p>
+
+                <h3 id="wind">
+                    -- km/h
+                </h3>
+
+            </div>
+
+
+            <div class="detail-card">
+
+                <span class="detail-icon">
+                    🌡️
+                </span>
+
+                <p>
+                    Pressure
+                </p>
+
+                <h3 id="pressure">
+                    -- hPa
+                </h3>
+
+            </div>
+
+
+            <div class="detail-card">
+
+                <span class="detail-icon">
+                    👁️
+                </span>
+
+                <p>
+                    Visibility
+                </p>
+
+                <h3 id="visibility">
+                    -- km
+                </h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- Hourly Forecast -->
+
+        <section class="forecast-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    Hourly Forecast
+                </h2>
+
+                <span>
+                    Next 8 hours
+                </span>
+
+            </div>
+
+
+            <div
+                id="hourly"
+                class="hourly-container"
+            >
+                <!-- JavaScript will add cards -->
+            </div>
+
+        </section>
+
+
+        <!-- Daily Forecast -->
+
+        <section class="forecast-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    5 Day Forecast
+                </h2>
+
+                <span>
+                    Upcoming days
+                </span>
+
+            </div>
+
+
+            <div
+                id="daily"
+                class="daily-container"
+            >
+                <!-- JavaScript will add cards -->
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+
+        <footer>
+            Weather data powered by Open-Meteo
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
